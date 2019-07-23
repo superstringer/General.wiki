@@ -6,6 +6,7 @@ Table of Contents
   * [Tmux](Tmux)
   * [WSL](WSL)
   * [GPU](GPU)
+  * [Oh My Zsh](Oh-My-Zsh)
 * [Git Commands](Git-Commands)
 * [NLP resources](NLP-resources)
 * [Python](Python)
