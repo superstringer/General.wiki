@@ -172,3 +172,10 @@ To measure time for a calculation in python, e.g. calculate cosine distances, do
 ```
 >>> timeit.timeit('cosine(a,b)',setup="from scipy.spatial.distance import cosine; import numpy as np; a = np.random.rand(1,136702); b = np.random.rand(1,136702)",number=1000)
 ```
+
+### Python frozenset()
+The frozenset() method returns an immutable frozenset object initialized with elements from the given iterable. 
+
+Frozen set is just an immutable version of a Python set object. While elements of a set can be modified at any time, elements of frozen set remains the same after creation.
+
+Due to this, frozen sets can be used as key in Dictionary or as element of another set. But like sets, it is not ordered (the elements can be set at any index).
