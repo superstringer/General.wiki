@@ -7,8 +7,8 @@ $ pip3 install --user pipenv
 ## Add pipenv (and other python scripts) to PATH
 ```
 $ echo "PATH=$HOME/.local/bin:$PATH" >> ~/.bashrc
+$ source ~/.bashrc
 ```
-source ~/.bashrc
 
 ## IPython
 ### Install IPython
